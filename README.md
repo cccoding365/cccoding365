@@ -55,12 +55,12 @@
 
 <h3>Sentence shared with you</h3>
 <p>
-     <b>「实际上他成功和失败都因为同一个原因，即纯粹的、邪恶的自大。」</b>
+     <b>「须知政权是由枪杆子中取得的。」</b>
 </p>
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 17°C, <i>clear sky</i></b></br>Today, the sun rises at
+     Currently, the weather is: <b> 19°C, <i>clear sky</i></b></br>Today, the sun rises at
      <b>06:33 AM</b> and sets at <b>05:18 PM</b>.
 </p>
 </p>
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Sunday, November 29, 2026, 00:34:53 GMT+8
+     Last refresh: Sunday, November 29, 2026, 09:00:04 GMT+8
 </p>
 
 <p>

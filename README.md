@@ -55,12 +55,12 @@
 
 <h3>Sentence shared with you</h3>
 <p>
-     <b>「太阳遥不可及，少年一往无前。」</b>
+     <b>「俱往矣，数风流人物，还看今朝。」</b>
 </p>
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 13°C, <i>overcast clouds</i></b></br>Today, the sun rises at
+     Currently, the weather is: <b> 14°C, <i>scattered clouds</i></b></br>Today, the sun rises at
      <b>06:46 AM</b> and sets at <b>05:23 PM</b>.
 </p>
 </p>
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Sunday, December 20, 2026, 06:44:05 GMT+8
+     Last refresh: Sunday, December 20, 2026, 11:28:49 GMT+8
 </p>
 
 <p>

@@ -60,7 +60,7 @@
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 17°C, <i>broken clouds</i></b></br>Today, the sun rises at
+     Currently, the weather is: <b> 23°C, <i>few clouds</i></b></br>Today, the sun rises at
      <b>06:48 AM</b> and sets at <b>05:25 PM</b>.
 </p>
 </p>
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Thursday, December 24, 2026, 05:01:04 GMT+8
+     Last refresh: Thursday, December 24, 2026, 12:43:28 GMT+8
 </p>
 
 <p>

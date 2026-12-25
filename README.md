@@ -55,12 +55,12 @@
 
 <h3>Sentence shared with you</h3>
 <p>
-     <b>「后代人的权利远比当代人的欲望更重要。」</b>
+     <b>「风啊，你还要吹到何时......」</b>
 </p>
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 20°C, <i>mist</i></b></br>Today, the sun rises at
+     Currently, the weather is: <b> 13°C, <i>overcast clouds</i></b></br>Today, the sun rises at
      <b>06:48 AM</b> and sets at <b>05:26 PM</b>.
 </p>
 </p>
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Friday, December 25, 2026, 12:26:40 GMT+8
+     Last refresh: Friday, December 25, 2026, 23:26:17 GMT+8
 </p>
 
 <p>

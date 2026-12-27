@@ -55,12 +55,12 @@
 
 <h3>Sentence shared with you</h3>
 <p>
-     <b>「如果你没有做好准备，你就是在准备失败。」</b>
+     <b>「为学日益，为道日损。」</b>
 </p>
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 7°C, <i>clear sky</i></b></br>Today, the sun rises at
+     Currently, the weather is: <b> 11°C, <i>clear sky</i></b></br>Today, the sun rises at
      <b>06:49 AM</b> and sets at <b>05:27 PM</b>.
 </p>
 </p>
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Sunday, December 27, 2026, 07:21:20 GMT+8
+     Last refresh: Sunday, December 27, 2026, 12:03:11 GMT+8
 </p>
 
 <p>

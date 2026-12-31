@@ -55,13 +55,13 @@
 
 <h3>Sentence shared with you</h3>
 <p>
-     <b>「曾经沧海难为水，除却巫山不是云。」</b>
+     <b>「美人自刎乌江岸，战火曾烧赤壁山，将军空老玉门关。」</b>
 </p>
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 18°C, <i>mist</i></b></br>Today, the sun rises at
-     <b>06:51 AM</b> and sets at <b>05:29 PM</b>.
+     Currently, the weather is: <b> 18°C, <i>broken clouds</i></b></br>Today, the sun rises at
+     <b>06:51 AM</b> and sets at <b>05:30 PM</b>.
 </p>
 </p>
 
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Thursday, December 31, 2026, 19:53:28 GMT+8
+     Last refresh: Friday, January 01, 2027, 03:27:44 GMT+8
 </p>
 
 <p>

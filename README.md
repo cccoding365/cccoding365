@@ -55,12 +55,12 @@
 
 <h3>Sentence shared with you</h3>
 <p>
-     <b>「花无人戴，酒无人劝，醉也无人管。」</b>
+     <b>「事实上，你在所有地方都死了，除去某一处小小所在（这里）。」</b>
 </p>
 
 <h3>Welcome to Amoy</h3>
 <p>
-     Currently, the weather is: <b> 14°C, <i>clear sky</i></b></br>Today, the sun rises at
+     Currently, the weather is: <b> 12°C, <i>overcast clouds</i></b></br>Today, the sun rises at
      <b>06:51 AM</b> and sets at <b>05:30 PM</b>.
 </p>
 </p>
@@ -69,7 +69,7 @@
 
 <p>
      This <i>README</i> file is generated <b>every 4 hours</b>!<br />
-     Last refresh: Friday, January 01, 2027, 20:06:01 GMT+8
+     Last refresh: Saturday, January 02, 2027, 05:56:08 GMT+8
 </p>
 
 <p>
